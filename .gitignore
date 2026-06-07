@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# IDE-specific files
+.vscode/
+
+# Ruff cache
+.ruff_cache/
+
+# coverage reports
+.coverage
+
+# Ignore result folders（忽略结果文件夹）
+results/
+results_*/
+logs/
+archive_cleanup/
