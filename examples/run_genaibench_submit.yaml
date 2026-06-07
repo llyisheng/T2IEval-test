@@ -1,0 +1,25 @@
+model: diffusers
+model_args:
+  pretrained: stabilityai/stable-diffusion-xl-base-1.0
+  dtype: float16
+  disable_safety_checker: true
+
+generation:
+  steps: 20
+  guidance_scale: 7.5
+  seed: 42
+  width: 1024
+  height: 1024
+  num_images_per_prompt: 1
+
+evaluations:
+  genaibench:
+    eval_args:
+      dataset_config_name: image_generation
+      split: test_v1
+      seed: 1001
+      num_samples: 16
+      dedupe_prompts: true
+      scorer: vqa
+      vqa_model_id: Salesforce/blip-vqa-base
+      vqa_local_files_only: false
